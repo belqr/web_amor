@@ -1,0 +1,3 @@
+html { background: #150136; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, img { -webkit-user-select: none; user-select: none; }
